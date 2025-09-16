@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Playground Web</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Playground Web</h1>
+    <p>Ambiente interativo de aprendizado</p>
+  </header>
+
+  <main>
+    <section class="editor">
+      <h2>HTML</h2>
+      <textarea id="html-code" spellcheck="false">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Teste</title>
+</head>
+<body>
+  <h1>Olá, mundo!</h1>
+  <p>Esse é o conteúdo da minha página.</p>
+</body>
+</html>
+      </textarea>
+
+      <h2>CSS</h2>
+      <textarea id="css-code" spellcheck="false">
+h1 {
+  color: blue;
+  text-align: center;
+}
+p {
+  color: gray;
+  font-size: 18px;
+  text-align: center;
+}
+      </textarea>
+
+      <h2>JavaScript</h2>
+      <textarea id="js-code" spellcheck="false">
+// Exemplo simples
+console.log("JS funcionando!");
+      </textarea>
+    </section>
+
+    <section class="preview">
+      <h2>Preview</h2>
+      <iframe id="preview"></iframe>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
